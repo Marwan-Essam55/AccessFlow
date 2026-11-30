@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AccessFlow/AccessFlow.csproj" />
+  <Project Path="AccessFlowAPI/AccessFlowAPI.csproj" />
+</Solution>
