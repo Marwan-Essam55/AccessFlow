@@ -1,8 +1,6 @@
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://access-flow-client.vercel.app)
-[![Live API](https://img.shields.io/badge/API_Docs-Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)](https://accessflow.runasp.net/swagger)
 
 > **Live Demo:** [https://access-flow-client.vercel.app](https://access-flow-client.vercel.app) *(Includes one-click demo logins for Employee, Manager, and IT roles)*  
-> **Live API (Swagger):** [https://accessflow.runasp.net/swagger](https://accessflow.runasp.net/swagger)  
 > **Frontend Repository:** [AccessFlow-Client (Angular + Tailwind + SignalR)](https://github.com/Marwan-Essam55/AccessFlow-Client)
 
 # AccessFlow — Just-In-Time Role-Based Access Control (RBAC) API
